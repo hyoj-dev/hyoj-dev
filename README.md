@@ -26,7 +26,7 @@ Backend Developer focused on building reliable services with Java and Spring Boo
 | --- | --- | --- | --- | --- |
 | [**StoryCraft**](https://github.com/hyoj-dev/storycraft-backend) | AI-powered English story learning service | Backend | Spring Boot, OpenAI, AWS | 2025.04 – 2025.10 |
 | [**Moassam**](https://github.com/7-baduki/moassam-backend) | AI observation journal and teacher community service | Backend | Spring Boot, OAuth2, OpenAI | 2026.03 – 2026.05 |
-| [**Didit**](https://github.com/orgs/ddiddit/repositories) | Team retrospective management service | Backend | Kotlin, Spring Boot | In progress |
+| [**Didit**](https://github.com/orgs/ddiddit/repositories) | Team retrospective management service | Backend | Kotlin, Spring Boot | 2026.06 ~ 2026.12 |
 
 ## Open Source Contributions
 
